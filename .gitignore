@@ -1,0 +1,8 @@
+/MATH
+.env
+test_main.http
+__pycache__/
+*.py[cod]
+*$py.class
+.idea/
+'@ | Add-Content -Path .\.gitignore
